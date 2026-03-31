@@ -1,0 +1,5 @@
+{
+  "name": "Social Media Masks",
+  "description": "An interactive web app exploring how social media masks true emotions using webcam tracking and physics.",
+  "requestFramePermissions": ["camera"]
+}
